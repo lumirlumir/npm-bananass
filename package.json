@@ -78,7 +78,7 @@
     "eslint": "^10.13.0",
     "eslint-lumir": "^0.0.0-canary.3",
     "husky": "^9.1.7",
-    "lint-staged": "^17.5.1",
+    "lint-staged": "^17.7.1",
     "npm-run-all2": "^9.0.3",
     "prettier": "^3.9.8",
     "typescript": "^6.0.3"
